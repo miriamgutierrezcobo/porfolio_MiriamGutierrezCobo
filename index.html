@@ -1,15 +1,13 @@
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mi Portfolio</title>
-
-  <!-- Fuente Montserrat -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
-  <meta property="og:image" content="https://tusitio.com/images/orla.jpg" />
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Miriam Gutiérrez Cobo | Portfolio de Ingeniería Biomédica</title>
+<!-- Fuente Montserrat -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<style>
   
     .logo-right,
 .logo-right2 {
@@ -357,266 +355,189 @@ h2 {
         margin: 0 auto;
       }
     }
-  </style>
-</head>
+  
+
+</style>
+<style>
+*{box-sizing:border-box} body{background:#f5f7fa;color:#293545} header{background:#183044;padding:2.2rem 1rem;box-shadow:none} header p{margin:.5rem 0 0;color:#dce8f0} .menu{background:#fff;border-bottom:1px solid #dce3e9;justify-content:center;position:sticky;top:0;z-index:10} .menu button{color:#34465a} .menu button.selected{color:#0077a9;background:#e8f3f8} section{max-width:1000px;width:calc(100% - 32px);box-shadow:none;border:1px solid #e0e6ec;padding:2rem} #about>div,#about>div:first-child{background:#fff;box-shadow:none;border:1px solid #e0e6ec} #about>div:first-child img{width:200px;height:auto;object-fit:contain;object-position:top} .project-card{padding:1.6rem;border:1px solid #dce3e9;border-radius:12px;margin-bottom:1.5rem;background:#fff} .project-card h3{margin-top:.5rem} .project-card h4{margin-top:1.5rem} .eyebrow{font-size:.8rem;color:#526b7a;font-weight:600;letter-spacing:.03em} .process{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px} .process>div{background:#f3f7fa;border-left:3px solid #0077a9;padding:14px;border-radius:6px} .process p{margin:.5rem 0 0;font-size:.95rem} .note{font-size:.85rem;color:#566578} .experience-box,.edu-item{background:#f4f8fa;box-shadow:none} .experience-box:hover{background:#edf4f7} .logo-right,.logo-right2{max-width:35%;max-height:85px;object-fit:contain} a{color:#006d99} li{margin:.4rem 0} @media(max-width:600px){.menu{justify-content:flex-start}section{padding:1rem;width:calc(100% - 16px)}.project-card{padding:1rem}.process{grid-template-columns:1fr}header h1{font-size:1.7rem}#about>div:first-child img{width:160px;height:auto}.logo-right,.logo-right2{max-width:100px}}
+</style><style>.project-document{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:24px;align-items:start;margin-top:18px}.project-document img{width:100%;height:auto;max-height:300px;object-fit:contain;object-position:top;border:1px solid #e0e6ec;border-radius:8px}.project-document p:first-child{margin-top:0}.download-project{display:inline-block;background:#183044;color:white;padding:11px 16px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.9rem}.download-project:hover{background:#0077a9}@media(max-width:600px){.project-document{grid-template-columns:1fr}.project-document img{max-width:220px;margin:auto}}</style></head>
 <body>
-
-  <header>
-    <h1>Mi Portfolio</h1>
-  </header>
-  
-  <nav class="menu">
-    <button onclick="showSection('about')">Sobre mí</button>
-    <button onclick="showSection('skills')">Conocimientos técnicos</button>
-    <button onclick="showSection('educacion')">Formación</button>
-    <button onclick="showSection('projects')">Proyectos</button>
-    <button onclick="showSection('experience')">Trayectoria Profesional</button>
-  </nav>
-
-  <section id="about" class="active">
-   
-    <!-- Sobre mí con foto a la derecha -->
-    <div>
-      <div style="flex: 1;">
-        <h2>Sobre mí</h2>
-        <h3>Miriam Gutiérrez Cobo</h3>
-        <p>Soy estudiante de <strong>Ingeniería Biomédica</strong>. Esto me ha permitido adquirir conocimientos técnicos, a la vez que desarrollar habilidades analíticas y de resolución de problemas que han entrenado mi mente para afrontar retos complejos. Me apasiona seguir aprendiendo y creciendo, explorando cómo la tecnología puede mejorar la salud y la calidad de vida de las personas.</p>
-      </div>
-      <div>
-        <img src="images/yo.jpg" />
-      </div>
-    </div>
-
-    <!-- Situación actual-->
-    <div>
-      <h4>Situación actual</h4>
-      <p>Actualmente curso 4º de la carrera de Ingeniería Biomédica en la Universidad Politécnica de Madrid. Este año académico lo estoy realizando en Roma, en la Universidad Roma Tre, como parte del programa Erasmus. Esta experiencia me permite aprender en un entorno internacional, conocer otras culturas y enriquecerme tanto a nivel personal como académico.</p>
-    </div>
-
-    <!-- Intereses -->
-    <div>
-      <h4>Intereses</h4>
-      <p>Me atrae especialmente los ámbitos donde se pueda aplicar de forma directa el conocimiento técnico, como entornos de desarrollo donde los resultados se implementan, se prueban y tienen un impacto real. Me motiva contribuir a soluciones que mejoren la vida de las personas y respondan a necesidades concretas.</p>
-      <p>Mis principales áreas de interés incluyen la biomecánica, la bioinstrumentación y los biomateriales. No obstante, también estoy interesada en otros ámbitos como la programación o el análisis de datos, siempre que me permitan seguir aprendiendo y aportar valor.</p>
-    </div>
-    <div>
-      <h4>Contacto</h4>
-      <p><strong>Linkedln</strong>: <a href="https://www.linkedin.com/in/miriam-guti%C3%A9rrez-cobo-1b095a309/" target="_blank"> Ir al perfil </a></p>
-      <p><strong>Email</strong>: <a href="mailto:gutierrezcobomiriam19@gmail.com">gutierrezcobomiriam19@gmail.com</a>
-      <p><strong>Curriculum</strong>: <a href="https://miriamgutierrezcobo.github.io/curriculum_MiriamGutierrezCobo/curriculum.pdf" download class="cv-button">Descargar CV</a> </p>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Proyectos</h2>
-
-    <div class="project-list">
-
-      <div class="project-card">
-        <h3>Needlesafe</h3>
-        <p>En el año 2023, la accidentalidad por pinchazos en el Hospital Universitario Marqués de Valdecilla (HUMV) fue de 174 casos, y el 90% de ellos ocurrieron en las manos del personal sanitario. Según el estudio EPINETAC, realizado por la Sociedad Española de Medicina Preventiva en colaboración con el Consejo General de Enfermería, en hospitales españoles se produjeron 14 pinchazos o cortes accidentales por cada 100 camas. De estos incidentes, el 46% afectaron a enfermeros.</p>
-
-        <p>Estos accidentes se ven favorecidos por factores como el estrés, la prisa, la falta de formación, la experiencia o la excesiva autoconfianza durante la recogida de objetos punzantes tras una técnica invasiva. NEEDLESAFE nace como solución a esta problemática.</p>
-        <div class="image-center">
-          <img src="images/neddlesafe.PNG" >
-        </div>
-
-        <p>Ante esto, se plantea <strong>needlesafe </strong>, un dispositivo para la recogida segura de jeringuillas orientado a entornos quirúrgicos con el objetivo de minimizar el riesgo de pinchazos accidentales en quirófano.</p>
-        <p>Mi participación incluyó el análisis de problemas funcionales del diseño original, la propuesta de mejoras, el modelado 3D mediante <strong>Fusion 360</strong> y la impresión del prototipo mediante <strong>impresoras 3D</strong>.</p>
-        <p>Proyecto desarrollado en <strong>Hospital Virtual Valdecilla</strong>. La información completa está sujeta a acuerdos de privacidad.</p>
-      </div>
-
-    </div>
-  </section>
-
-  
+<header>
+<h1>Miriam Gutiérrez Cobo</h1>
+<p>Ingeniera Biomédica · Portfolio</p></header>
+<nav class="menu">
+<button class="selected" onclick="showSection('about')">Sobre mí</button>
+<button onclick="showSection('educacion')">Formación</button>
+<button onclick="showSection('experience')">Trayectoria profesional</button>
+<button onclick="showSection('projects')">Proyectos</button>
+<button onclick="showSection('skills')">Conocimientos técnicos</button>
+</nav>
+<section class="active" id="about">
+<!-- Sobre mí con foto a la derecha -->
+<div>
+<div style="flex: 1;">
+<h2>Sobre mí</h2>
+<h3>Miriam Gutiérrez Cobo</h3>
+<p>Soy graduada en <strong>Ingeniería Biomédica</strong> por la Universidad Politécnica de Madrid. Me interesa especialmente el diseño y desarrollo de dispositivos médicos y la aplicación de la ingeniería a necesidades clínicas reales.</p>
+</div>
+<div>
+<img alt="Miriam Gutiérrez Cobo" onerror="this.onerror=null;this.src='sobremi.jpg';" src="images/sobremi.jpg"/>
+</div>
+</div>
+<!-- Situación actual-->
+<div>
+<h4>Situación actual</h4>
+<p>Actualmente estoy cursando el <strong>Máster en Ingeniería Biomédica en Tecnun</strong>, con especialización en tecnologías biomédicas.</p>
+<p>El máster me permite ampliar mis conocimientos técnicos a través de la especialización, complementándolos con formación en gestión empresarial, liderazgo y optimización de procesos. Además, incluye formación en la Clínica Universidad de Navarra, donde podemos conocer de primera mano los equipamientos médicos, su funcionamiento y su aplicación en el entorno hospitalario.</p>
+</div>
+<!-- Intereses -->
+<div><h4>Intereses</h4><p>Me interesa aplicar la ingeniería a problemas reales del ámbito sanitario y trabajar en soluciones que puedan ayudar a las personas. Lo que más me motiva es poder seguir el proceso desde la identificación de una necesidad hasta el desarrollo de una solución, comprobar si funciona y ver cómo se aplica en la práctica.</p><p>Dentro de la ingeniería biomédica, me interesa especialmente el diseño y desarrollo de dispositivos médicos, desde el planteamiento de una idea hasta el prototipado y las pruebas. También me atrae la ingeniería clínica, conocer cómo se utilizan los equipos médicos en los hospitales y cómo se pueden mejorar los procesos hospitalarios para facilitar el trabajo del personal sanitario y mejorar la atención a los pacientes.</p></div>
+<div>
+<h4>Contacto</h4>
+<p><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/miriam-guti%C3%A9rrez-cobo-1b095a309/" target="_blank"> Ir al perfil </a></p>
+<p><strong>Email</strong>: <a href="mailto:mgutierrezc.4@alumni.unav.es">mgutierrezc.4@alumni.unav.es</a>
+<p><strong>Curriculum</strong>: <a class="cv-button" download="" href="curriculum.pdf">Descargar CV</a> </p>
+</p></div>
+</section>
+<section id="projects">
+<h2>Proyectos</h2>
+<div class="project-list">
+<div class="project-card"><span class="eyebrow">Diseño de producto · Hospital Virtual Valdecilla</span><h3>NeedleSafe</h3><p>Dispositivo para la recogida segura de jeringuillas en entornos quirúrgicos, orientado a reducir el riesgo de pinchazos accidentales del personal sanitario. En 2023 se registraron 174 accidentes por pinchazos en el Hospital Universitario Marqués de Valdecilla, según los datos de partida del proyecto.</p><div class="image-center"><img alt="Imagen del proyecto NeedleSafe" src="images/neddlesafe.PNG"/></div><h4>Mi participación en el proyecto</h4><p>Durante mis prácticas en el Departamento de Innovación aprendí a utilizar Fusion 360 de forma autónoma. En las reuniones del equipo se planteaban necesidades y posibles soluciones, y se me asignó el proyecto NeedleSafe para trabajar en el diseño y la mejora del dispositivo.</p><div class="process"><div><b>01 · Bocetado</b><p>Realicé bocetos para plantear distintas soluciones y valorar cómo debía funcionar el producto.</p></div><div><b>02 · Diseño CAD</b><p>Trasladé los bocetos a Fusion 360, modelando las piezas y ajustando sus dimensiones y geometría.</p></div><div><b>03 · Prototipado 3D</b><p>Imprimí los diseños para comprobar su viabilidad física, funcionamiento y posibles limitaciones.</p></div><div><b>04 · Revisión y mejora</b><p>Revisaba los prototipos con mi responsable, incorporaba sus observaciones en Fusion 360 y volvía a imprimirlos. Repetíamos el proceso hasta mejorar el diseño.</p></div><div><b>05 · Pruebas en simulación clínica</b><p>Acudíamos a las salas de simulación médico-quirúrgica para comprobar la viabilidad de las propuestas en un entorno representativo, incluyendo pruebas de manipulación y recogida de instrumental, como bisturíes.</p></div></div><h4>Qué aprendí</h4><p>Aprendí a pasar de una necesidad clínica a una propuesta de diseño, fabricar prototipos, detectar problemas y realizar mejoras a partir de las pruebas y las revisiones del equipo.</p><p class="note">Proyecto desarrollado en Hospital Virtual Valdecilla. La información completa está sujeta a acuerdos de privacidad. Las pruebas descritas son de simulación, no una validación clínica formal.</p></div>
+<div class="project-card"><span class="eyebrow">Programación · Trabajo de fin de grado</span><h3>Diseño y análisis de una arquitectura híbrida gobernada para soporte a la prescripción empírica de antibióticos</h3><div class="project-document"><img alt="Portada original del TFG" src="images/portada_tfg.png"/><div><p>Mi TFG se centró en el diseño e implementación en Python de cuatro arquitecturas de soporte a la decisión clínica: una basada en reglas deterministas, otra en modelos de lenguaje (LLMs) y dos híbridas con mecanismos de abstención, delegación y verificación.</p><p>Mediante casos clínicos sintéticos de infección urinaria complicada y pielonefritis, comparé la cobertura, la consistencia y el comportamiento de los sistemas ante situaciones ambiguas. El objetivo fue estudiar cómo combinar la flexibilidad de los LLMs con el control y la trazabilidad de las reglas, no validar un producto para uso clínico.</p><a class="download-project" download="" href="tfg.pdf">Descargar TFG completo (PDF)</a></div></div></div><div class="project-card"><span class="eyebrow">Colaboración internacional</span><h3>Proyecto europeo EELISA</h3><div class="project-document"><img alt="Portada original de la presentación EELISA" src="images/portada_eelisa.png"/><div><p>En colaboración con un equipo internacional, estudiamos las fugas de aire tras la cirugía pulmonar y propusimos un hidrogel termosensible como alternativa para mejorar el sellado del tejido pulmonar, con aplicación mediante broncoscopio.</p><p>Analizamos los requisitos del biomaterial, como la biocompatibilidad, las propiedades mecánicas y la biorreabsorción. Estudiamos el poloxámero 407, el quitosano y el alginato sódico, y planteamos métodos de fabricación, una hoja de ruta regulatoria y una estimación de costes. Fue una propuesta conceptual de equipo.</p><a class="download-project" download="" href="EELISA.pdf">Descargar presentación (PDF)</a></div></div></div><div class="project-card"><span class="eyebrow">Emprendimiento</span><h3>PepeBrand</h3><p>PepeBrand es un proyecto de emprendimiento personal en el que diseño y elaboro mis propios collares de forma artesanal. Me encargo de buscar proveedores, seleccionar y comprar los materiales, gestionar las ventas y preparar los envíos. También he creado la página web de la marca y me ocupo de actualizarla con nuevos diseños, fotografías y contenidos.</p><a href="https://pepebrandaccesorios.com" rel="noopener" target="_blank">Visitar página web</a></div></div>
+</section>
 <section id="experience">
-  <h2>Trayectoria Profesional</h2>
-
-  <div class="experience-list">
-
-    <details class="experience-box" id="boton"> 
-      <summary>
-      <h3>Hospital Virtual Valdecilla</h3>
-      <img src="images/hvv.png" class="logo-right" />
-      </summary>
-      <h4 class="subtitulo">Jun, Jul, Ago [2025] - Prácticas</h4>
-      <p><strong2>Departamento de Innovación</strong2></p>
-      <p>Participación en el desarrollo del dispositivo Needlesafe, desde el análisis funcional hasta el diseño y prototipado 3D, en un entorno clínico simulado.</p>
-      <ul>
-        <li>Diseño 3D técnico con <strong>Autocad Fusion 360</strong>.</li>
-        <li>Manejo de impresoras 3D.</li>
-        <li>Uso de programas de impresión 3D (BambuStudio).</li>
-        <li>Selección materiales de impresión (PLA, PTGE, PLA con fibra de carbono).</li>
-        <li>Entorno de desarrollo de realidad virtual.</li>
-        <li>Informe de patentes.</li>
-        <li>Proceso iterativo de diseño: prototipado, prueba y mejora.</li>
-        <li>Aplicación práctica en entorno sanitario simulado.</li>
-      </ul>
-      <p><strong>Crecimiento profesional y personal.</strong></p>
+<h2>Trayectoria Profesional</h2>
+<div class="experience-list">
+<details class="experience-box" id="boton">
+<summary>
+<h3>Hospital Virtual Valdecilla</h3>
+<img class="logo-right" src="images/hvv.png"/>
+</summary>
+<h4 class="subtitulo">Jun, Jul, Ago [2025] - Prácticas</h4>
+<p><strong2>Departamento de Innovación</strong2></p>
+<p>Participación en el desarrollo del dispositivo Needlesafe, desde el análisis funcional hasta el diseño y prototipado 3D, en un entorno clínico simulado.</p>
+<ul>
+<li>Diseño 3D técnico con <strong>Autodesk Fusion 360</strong>.</li>
+<li>Manejo de impresoras 3D.</li>
+<li>Uso de programas de impresión 3D (BambuStudio).</li>
+<li>Selección materiales de impresión (PLA, PETG, PLA con fibra de carbono).</li>
+<li>Entorno de desarrollo de realidad virtual.</li>
+<li>Informe de patentes.</li>
+<li>Proceso iterativo de diseño: prototipado, prueba y mejora.</li>
+<li>Aplicación práctica en entorno sanitario simulado.</li>
+</ul>
+<p><strong>Crecimiento profesional y personal.</strong></p>
       Conocí el entorno de simulación clínica y me familiaricé con el entorno hospitalario, ganando una visión práctica del sistema sanitario. Trabajar en un departamento de innovación, colaborando con ingenieros y técnicos de distintas disciplinas, me aportó una valiosa experiencia en trabajo multidisciplinar.
       
     </details>
-
-    <details class="experience-box">
-      <summary><h3>Hotel Spa Casona la Hondonada</h3>
-      <img src="images/HOTEL.jpg" class="logo-right" />
-      </summary>
-      <p> El trabajo en un hotel me permitió comprender las necesidades y expectativas de los clientes, así como hábitos de organización, orden y eficiencia en tareas de limpieza y mantenimiento. También reforcé mi capacidad de trabajar con ritmo y atención al detalle en un entorno exigente. </p>
-      <h4 class="subtitulo">Jul - Sept [2020 - 2023]</h4>
-      <p><strong>Recepción, desayunos y habitaciones</strong></p>
-      <ul>
-        <li>Gestión de check-ins y atención a los huéspedes en recepción.</li>
-        <li>Gestión de reservas y registro de cenas en el sistema.</li>
-        <li>Preparación y reposición del desayuno para los huéspedes.</li>
-        <li>Tareas de preparación de habitaciones (cambio de cama y lanchado).</li>
-      </ul>
-
-      <h4 class="subtitulo">[2014 - Actualidad]</h4>
-      <p><strong2>Gestión de redes sociales</strong2></p>
-      <ul>
-        <li>Captura y edición de fotos y videos del hotel.</li>
-        <li>Publicación de contenido en Instagram.</li>
-        <li>Promoción de instalaciones y eventos a través de redes sociales.</li>
-      </ul>
-    </details>
-
-    <details class="experience-box">
-      <summary><h3>Juntos para jugar</h3>
-      <img src="images/juntos para jugar.jpeg" class="logo-right2" />
-      </summary>
-      <h4 class="subtitulo">Feb - May [2023]</h4>
-      <p><strong2>Apoyo a diversidad funcional – Voluntariado</strong2></p>
-      <p>Colaboración en actividades inclusivas con personas adultas con diversidad funcional, desarrollando habilidades para gestionar situaciones sensibles y adaptarme a distintas necesidades emocionales y de comportamiento. </p>
-      <ul>
-        <li>Acompañamiento en actividades recreativas como salidas al cine, teatro y paseos. </li>
-        <li>Apoyo en la integración social y el fomento de la autonomía personal.</li>
-        <li>Desarrollo de habilidades de empatía, comunicación y trabajo en equipo.</li>
-      </ul>
-    </details>
-
-  </div>
+<details class="experience-box">
+<summary><h3>Hotel Spa Casona la Hondonada</h3>
+<img class="logo-right" src="images/HOTEL.jpg"/>
+</summary>
+<p> El trabajo en un hotel me permitió comprender las necesidades y expectativas de los clientes, así como hábitos de organización, orden y eficiencia en tareas de limpieza y mantenimiento. También reforcé mi capacidad de trabajar con ritmo y atención al detalle en un entorno exigente. </p>
+<h4 class="subtitulo">Jul - Sept [2020 - 2023]</h4>
+<p><strong>Recepción, desayunos y habitaciones</strong></p>
+<ul>
+<li>Gestión de check-ins y atención a los huéspedes en recepción.</li>
+<li>Gestión de reservas y registro de cenas en el sistema.</li>
+<li>Preparación y reposición del desayuno para los huéspedes.</li>
+<li>Tareas de preparación de habitaciones (cambio de cama y planchado).</li>
+</ul>
+<h4 class="subtitulo">[2014 - Actualidad]</h4>
+<p><strong2>Gestión de redes sociales</strong2></p>
+<ul>
+<li>Captura y edición de fotos y videos del hotel.</li>
+<li>Publicación de contenido en Instagram.</li>
+<li>Promoción de instalaciones y eventos a través de redes sociales.</li>
+</ul>
+</details>
+<details class="experience-box">
+<summary><h3>Juntos para jugar</h3>
+<img class="logo-right2" src="images/juntos para jugar.jpeg"/>
+</summary>
+<h4 class="subtitulo">Feb - May [2023]</h4>
+<p><strong2>Apoyo a diversidad funcional – Voluntariado</strong2></p>
+<p>Colaboración en actividades inclusivas con personas adultas con diversidad funcional, desarrollando habilidades para gestionar situaciones sensibles y adaptarme a distintas necesidades emocionales y de comportamiento. </p>
+<ul>
+<li>Acompañamiento en actividades recreativas como salidas al cine, teatro y paseos. </li>
+<li>Apoyo en la integración social y el fomento de la autonomía personal.</li>
+<li>Desarrollo de habilidades de empatía, comunicación y trabajo en equipo.</li>
+</ul>
+</details>
+</div>
 </section>
-
-
-
-<section id="educacion" >
-  <h2>Formación</h2>
-
-  <!-- 1. Educación formal -->
-  <div class="education-box">
-    <h3>Educación</h3>
-    <div class="edu-item">
-      <img src="images/upm.png" class="edu-img">
-      <div class="edu-text">
-      <strong>Grado en Ingeniería Biomédica</strong> [2022–2026]
-      <p>Universidad politécnica de Madrid · Escuela Técnica Superior de Ingenierios de Telecomunicaciones </p>
-      <p>Università Roma Tre - Movilidad Erasmus </p>
-      </div>
-    </div>
-  </div>
-
-  <!-- 2. Cursos -->
-  <div class="education-box">
-    <h3>Formación Complementaria</h3>
-     <div class="edu-item">
-      <img src="images/freecodecamp.png" class="edu-img">
-      <div class="edu-text">
-      <strong>Curso "Legacy Python for Everybody" </strong> [2025]
+<section id="educacion">
+<h2>Formación</h2>
+<!-- 1. Educación formal -->
+<div class="education-box">
+<h3>Educación</h3>
+<div class="edu-item"><img class="edu-img" src="images/tecnun.jpeg" alt="Tecnun – Universidad de Navarra"/><div class="edu-text"><strong>Máster en Ingeniería Biomédica</strong> [2026–Actualidad]<p>Tecnun · Universidad de Navarra</p></div></div><div class="edu-item">
+<img class="edu-img" src="images/upm.png"/>
+<div class="edu-text">
+<strong>Grado en Ingeniería Biomédica</strong> [2022–2026]
+      <p>Universidad Politécnica de Madrid · Escuela Técnica Superior de Ingenieros de Telecomunicaciones </p>
+<p>Università Roma Tre - Movilidad Erasmus </p>
+</div>
+</div>
+</div>
+<!-- 2. Cursos -->
+<div class="education-box">
+<h3>Formación Complementaria</h3>
+<div class="edu-item">
+<img class="edu-img" src="images/freecodecamp.png"/>
+<div class="edu-text">
+<strong>Curso "Legacy Python for Everybody" </strong> [2025]
       <p>freeCodeCamp</p>
-      <p class="edu-description">
+<p class="edu-description">
         Curso en inglés de Python, desde conceptos básicos hasta programación avanzada, bases de datos y visualización de datos.
       </p>
-      </div>
-    </div>
-    <div class="edu-item">
-      <img src="images/upm.png" class="edu-img">
-      <div class="edu-text">
-      <strong>Proyecto EELISA</strong> [2025]
+</div>
+</div>
+<div class="edu-item">
+<img class="edu-img" src="images/upm.png"/>
+<div class="edu-text">
+<strong>Proyecto EELISA</strong> [2025]
       <p>Universidad Politécnica de Madrid</p>
-      <p class="edu-description">
+<p class="edu-description">
       Investigación y presentación oral junto a otros miembros de la UPM de Bucarest sobre soluciones basadas en biomateriales para tratar fugas de aire en los pulmones tras cirugías.
       </p>
-      </div>
-    </div>
-    <div class="edu-item">
-      <img src="images/mara.png" class="edu-img">
-      <div class="edu-text">
-      <strong>Curso de debate y oratoria</strong> [2023–2024]
+</div>
+</div>
+<div class="edu-item">
+<img class="edu-img" src="images/mara.png"/>
+<div class="edu-text">
+<strong>Curso de debate y oratoria</strong> [2023–2024]
       <p>Colegio Mayor Mara</p>
-      <p class="edu-description">
-        Clases teóricas y prácticas centradas en el desarrollo de argumentación, pensamiento crítico y expresión oral. <br>
+<p class="edu-description">
+        Clases teóricas y prácticas centradas en el desarrollo de argumentación, pensamiento crítico y expresión oral. <br/>
         Participación en torneo de debate académico CMM y torneo de debate BP Regional Sur.
-      </div>
-      </p>
-  </div>
-
-   
-  </div>
-
-  <!-- 3. Certificados -->
-  <div class="education-box">
-    <h3>Certificados</h3>
-    <div class="edu-item">
-        <img src="images/upm.png" class="edu-img">
-        <div class="edu-text">
-        <strong>EELISA - European Engineering Learning Innovation and Science Alliance</strong> [2025]
+      </p></div>
+</div>
+</div>
+<!-- 3. Certificados -->
+<div class="education-box">
+<h3>Certificados</h3>
+<div class="edu-item">
+<img class="edu-img" src="images/upm.png"/>
+<div class="edu-text">
+<strong>EELISA - European Engineering Learning Innovation and Science Alliance</strong> [2025]
         <p>Universidad Politécnica de Madrid</p>
-        </div>
-    </div>
-    <div class="edu-item">
-      <img src="images/bc.png" class="edu-img">
-      <div class="edu-text">
-      <strong>Aptis C</strong> [2023]
+</div>
+</div>
+<div class="edu-item">
+<img class="edu-img" src="images/bc.png"/>
+<div class="edu-text">
+<strong>Aptis C</strong> [2023]
       <p>British Council</p>
-      </div>
-    </div>
-</section>
-
+</div>
+</div>
+</div></section>
 <section id="skills">
-  <div class="education-box">
-    <h2>Conocimientos Técnicos</h2>
-    <ul>
-      <li>Modelado 3D con <strong>Fusion 360</strong>.</li>
-      <li>Impresión 3D utilizando PLA, PLA con Fibra de Carbono y PETG.</li>
-      <li>Manejo de programas de impresión 3D como <strong>Bambu Lab, Formlabs y Chitubox</strong>.</li>
-      <li>Modelado y renderizado 3D con <strong>Blender</strong>. </li>
-      <li>Programación con <strong>Python</strong>, <strong>JavaScript</strong> y <strong>C++</strong> orientada a microcontroladores.</li>
-      <li>Programación avanzada orientada a objetos con <strong>Java</strong>.</li>
-      <li>Gestión de bases de datos SQL y NoSQL con <strong>MongoDB</strong>.</li>
-      <li>Análisis matemático y modelado numérico con <strong>MATLAB</strong>.</li>
-      <li>Simulación biomecánica mediante <strong>FEBio</strong>.</li>
-    </ul>
-    <div class="skills-logos">
-      <img src="images/fusio 360.png"  title="Fusion 360">
-      <img src="images/bambu.png"  title="Bambu Lab">
-      <img src="images/formlabs.png"  title="Formlabs">
-      <img src="images/chitubox.jfif"  title="Chitubox">
-      <img src="images/blender.png"  title="Blender">
-      <img src="images/python.jfif"  title="Python">
-      <img src="images/javascript.png"  title="JavaScript">
-      <img src="images/c++.png"  title="C++">
-      <img src="images/java.png" title="Java">
-      <img src="images/mongodb.png"  title="MongoDB">
-      <img src="images/matlab.jpeg" title="Matlab">
-      <img src="images/febio.jfif" title="FEBio">
-      
-    </div>
-</section>
+<div class="education-box">
+<h2>Conocimientos Técnicos</h2>
+<ul><li><strong>Lenguajes de programación: </strong>Java, Python, JavaScript, R, C++ (básico)</li><li><strong>Entornos de desarrollo: </strong>Eclipse, VSCode, RStudio</li><li><strong>Simulación y modelado: </strong>Fusion 360, FEBio, MATLAB</li><li><strong>Procesamiento de imagen médica: </strong>3D Slicer y QuPath (básico)</li><li><strong>Impresión 3D: </strong>BambuLab y materiales de impresión (PLA, PETG)</li><li><strong>Bases de datos: </strong>SQL y NoSQL</li></ul>
 
-  <script>
-    function showSection(sectionId) {
-      const sections = document.querySelectorAll('section');
-      sections.forEach(section => {
-        if (section.id === sectionId) {
-          section.classList.add('active');
-        } else {
-          section.classList.remove('active');
-        }
-      });
-    }
-  </script>
-
+</div></section>
+<script>function showSection(sectionId) { document.querySelectorAll('section').forEach(section => section.classList.toggle('active', section.id === sectionId)); document.querySelectorAll('nav button').forEach(button => button.classList.toggle('selected', button.getAttribute('onclick').includes("'"+sectionId+"'"))); window.scrollTo({top:0,behavior:'auto'}); }</script>
 </body>
 </html>
-
